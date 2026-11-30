@@ -81,6 +81,7 @@ Open the downloaded file in Microsoft Power BI Desktop. Use the Year slicers, pa
 |---|---|
 | `PowerBI/` | Interactive Power BI report (.pbix) |
 | `Screenshots/` | Previews of all five dashboard pages |
+| `documentation/` | [Data dictionary and relational data model](documentation/data_dictionary.md) |
 
 ## Author
 
