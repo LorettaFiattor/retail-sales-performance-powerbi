@@ -1,38 +1,11 @@
 # Retail Sales Performance | Power BI Analytics Dashboard
 
-## Project Overview
+A five-page interactive Power BI dashboard analyzing retail sales, customer purchasing behavior, product and supplier performance, stores, and promotional activity to support business performance monitoring and decision-making.
 
-Developed a five-page interactive Power BI dashboard to analyze retail sales performance, customer purchasing behavior, product and supplier contributions, store operations, and promotional activity.
-
-The project transforms transactional retail data into actionable business insights through data modeling, DAX calculations, time intelligence, and executive-focused visualizations.
-
-## Explore the Power BI Dashboard
-
-**[Download the Interactive Power BI Dashboard (.pbix)](PowerBI/Retail_Sales_Performance.pbix)**
-
-Download the Power BI project file and open it using Microsoft Power BI Desktop to explore the complete five-page interactive dashboard.
-
-**Dashboard features:**
-- Interactive Year slicers for filtering report data.
-- Navigation across five analytical pages.
-- Dynamic KPI cards and performance visualizations.
-- Month-over-month sales growth analysis.
-- Product-ranking bookmarks for switching between highest- and lowest-selling products.
-
-**Note:** Power BI Desktop is required to open the `.pbix` file. Dashboard screenshots are available below for visitors who do not have Power BI installed.
-
-## Business Objectives
-
-- Monitor revenue, order volume, units sold, and average order value.
-- Evaluate monthly sales trends and month-over-month growth.
-- Identify top-performing products, categories, and suppliers.
-- Analyze customer purchasing patterns and geographic revenue contributions.
-- Assess store performance and sales distribution across promotional discount levels.
-
-## Executive Performance Snapshot
+## Key Findings
 
 | KPI | Result |
-|---|---|
+|---|---:|
 | Total Sales | $3.83 billion |
 | Total Orders | 300,000 |
 | Total Units Sold | 1.50 million |
@@ -43,72 +16,75 @@ Download the Power BI project file and open it using Microsoft Power BI Desktop 
 
 *Figures reflect the full dataset with the Year filter set to All.*
 
-## Dashboard Pages
+- **Geographic performance:** Mumbai led the four store cities displayed, generating approximately $1.2 billion in sales.
+- **Monthly performance:** December 2020 recorded the highest completed-month sales ($83.42 million), while February 2022 recorded the lowest ($72.02 million).
+- **Sales growth:** Month-over-month growth peaked at 13.53% in March 2021 and reached its lowest point of −10.40% in February 2022.
+- **Customer spending:** Average sales per purchasing customer were approximately $76.73K.
+
+These insights support geographic prioritization, sales trend monitoring and customer performance analysis.
+
+## Dashboard Previews
 
 ### 1. Executive Overview
 
 ![Executive Overview](Screenshots/01_Overview.png)
 
-Provides a consolidated view of revenue, orders, units sold, average order value, monthly sales performance, leading product categories, and geographic sales contributions.
+Tracks core sales KPIs, monthly performance, leading product categories and geographic sales contributions.
 
 ### 2. Sales Trend & Growth Analysis
 
 ![Sales Trend](Screenshots/02_Sales_Trend.png)
 
-Analyzes monthly revenue trends, month-over-month sales changes, growth rates, and strongest and weakest periods.
+Analyzes monthly revenue, month-over-month changes and strongest and weakest sales periods.
 
 ### 3. Product & Supplier Performance
 
 ![Product and Supplier Performance](Screenshots/03_Products_Suppliers.png)
 
-Evaluates leading products by revenue and units sold, category performance, supplier contributions, and product pricing.
-
-Includes interactive bookmarks to switch between highest-selling and lowest-selling products by units sold.
+Compares products, categories, suppliers and pricing, with bookmarks for highest- and lowest-selling products by units sold.
 
 ### 4. Customer Analysis
 
 ![Customer Analysis](Screenshots/04_Customers.png)
 
-Examines purchasing customers by city, geographic revenue distribution, leading customers, and monthly customer registrations.
+Examines purchasing customers by city, geographic revenue, leading customers and monthly registrations.
 
 ### 5. Store & Promotion Performance
 
 ![Store and Promotion Performance](Screenshots/05_Stores_Promotions.png)
 
-Compares stores by revenue and order volume, identifies leading promotions, and examines sales across discount levels.
+Compares store revenue, order volumes, leading promotions and sales across discount levels.
 
-## Key Business Insights
+## Technical Implementation
 
-- **Revenue:** Total recorded sales reached approximately $3.83 billion across 300,000 orders.
-- **Geographic performance:** Mumbai generated the highest sales among the four cities displayed, at approximately $1.2 billion.
-- **Monthly performance:** December 2020 recorded the highest completed-month sales of approximately $83.42 million, while February 2022 recorded the lowest at approximately $72.02 million.
-- **Sales growth:** The strongest month-over-month growth was 13.53% in March 2021, while the weakest was -10.40% in February 2022.
-- **Customers:** Approximately 50,000 unique customers made purchases, with average sales per purchasing customer of approximately $76.73K.
+| Tool / Skill | Application |
+|---|---|
+| Power BI Desktop | Interactive reports, KPI cards, slicers, navigation and bookmarks |
+| Power Query | Data preparation and transformation |
+| DAX | Measures, time intelligence, filter context and ranking calculations |
+| Data Modeling | Relationships across orders, order items, products, customers, stores, promotions, suppliers and a dedicated calendar table |
 
-These findings are descriptive and should not be interpreted as evidence of causation.
+## Data Coverage & Limitations
 
-## Tools and Technical Skills
+The analysis uses a retail sales dataset covering transactions from January 2020 through January 1, 2024. The original source and nature of the dataset have not been independently verified. Findings should therefore be interpreted within the context of the available data.
 
-- **Power BI Desktop:** Interactive dashboards, report design, slicers, and bookmarks.
-- **Power Query:** Data preparation and transformation.
-- **DAX:** Measures, filter context, time intelligence, and ranking calculations.
-- **Data Modeling:** Relationships across orders, order items, products, customers, stores, promotions, suppliers, and a dedicated calendar table.
-- **Business Analytics:** Revenue analysis, growth measurement, customer segmentation, and performance benchmarking.
+- The incomplete January 2024 reporting month is excluded from completed-month trend and growth comparisons but included in overall sales KPIs.
+- The analysis focuses on sales performance, not profitability. Promotional sales comparisons do not establish causal effectiveness.
 
-## Data Coverage and Reporting Considerations
+## Explore the Dashboard
 
-The dataset contains transactions from January 2020 through January 1, 2024.
+**[Download the Interactive Power BI Dashboard (.pbix)](PowerBI/Retail_Sales_Performance.pbix)**
 
-January 2024 is a partial reporting month and is excluded from completed-month trend and growth comparisons. Overall sales KPIs include all recorded transactions.
+Open the downloaded file in Microsoft Power BI Desktop. Use the Year slicers, page navigation and product-ranking bookmarks to explore the report.
 
-## Project Files
-
-Dashboard screenshots are available in the `Screenshots` folder.
-
-The interactive Power BI report file may be added separately after confirming file size and public-sharing suitability.
+| Repository Folder | Contents |
+|---|---|
+| `PowerBI/` | Interactive Power BI report (.pbix) |
+| `Screenshots/` | Previews of all five dashboard pages |
 
 ## Author
 
-Power BI | Financial Analysis | Business Intelligence | Data Analytics
+**Loretta Fiattor**   
+Tax Technology & Transformation | Finance Transformation | Data Analytics & Automation | Notre Dame MBA ’26
 
-*Portfolio project demonstrating end-to-end retail performance analysis and executive dashboard development.*
+[LinkedIn](https://www.linkedin.com/in/loretta-fiattor/) · [GitHub](https://github.com/LorettaFiattor)
